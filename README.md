@@ -67,6 +67,57 @@ streamlit run main.py
 
 ---
 
+## 📖 使用指南（源码运行）
+
+克隆项目后只需 **5 步**：
+
+### 1. 环境准备
+
+```bash
+# 需要 Python 3.10 或更高版本
+python --version
+# 如果没有，去 https://python.org 下载安装（勾选 ✓ Add to PATH）
+```
+
+### 2. 安装依赖
+
+```bash
+pip install -r requirements.txt
+```
+
+### 3. 启动
+
+```bash
+streamlit run main.py
+```
+
+浏览器自动打开 `http://localhost:8501`
+
+### 4. 配置 API Key
+
+进入左侧 **🔧 设置** 页面：
+- 选择一个模型平台（推荐 DeepSeek，便宜好用）
+- 填入 API Key（去对应平台注册获取，DeepSeek 新用户送免费额度）
+- 点击保存
+
+### 5. 开始出卷
+
+按首页①②③步骤操作：
+1. **上传教材** — 拖入 PDF 或 TXT 文件，AI 自动提取知识点
+2. **配置组卷** — 设标题/时间/难度，增减 Section，选题型和数量
+3. **AI 出卷** — 点击「开始出卷」，等待生成，下载 Word/PDF/答题卡
+
+### ⚠️ 常见问题
+
+| 问题 | 解决 |
+|------|------|
+| 没 API Key | DeepSeek 注册送额度：[platform.deepseek.com](https://platform.deepseek.com) |
+| Mac 报错 `PIL` | `pip install Pillow` |
+| 提示词模板想改 | 设置页 → 提示词模板 → 自定义 |
+| 出卷失败 | 检查 API Key 是否填对，切换到「自定义」试其他 API |
+
+---
+
 ## 打包 exe（Windows）
 
 ```bash
